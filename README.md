@@ -34,7 +34,7 @@
   </p>
 
   <p><a href="https://github.com/kagaminehaku/OpenShiina/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/kagaminehaku/OpenShiina?style=for-the-badge&labelColor=1F2326&color=137A7F"></a> <a href="https://github.com/kagaminehaku/OpenShiina/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/kagaminehaku/OpenShiina/total?style=for-the-badge&labelColor=1F2326&color=0E6266"></a> <a href="https://github.com/kagaminehaku/OpenShiina/blob/master/docs/compatibility.md"><img alt="Games playing through" src="https://img.shields.io/badge/games-160%2B%20play%20through-E12885?style=for-the-badge&labelColor=1F2326"></a></p>
-  <p><img alt="Windows, Linux, Android and Nintendo Switch" src="https://img.shields.io/badge/Windows%20·%20Linux%20·%20Android%20·%20Switch-373B3E?style=for-the-badge"></p>
+  <p><img alt="Windows, macOS, Linux, Android and Nintendo Switch" src="https://img.shields.io/badge/Windows%20·%20macOS%20·%20Linux%20·%20Android%20·%20Switch-373B3E?style=for-the-badge"></p>
 </div>
 
 <br>
